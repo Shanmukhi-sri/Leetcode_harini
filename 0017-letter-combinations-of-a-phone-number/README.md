@@ -8,7 +8,7 @@
 <pre>
 <strong>Input:</strong> digits = &quot;23&quot;
 <strong>Output:</strong> [&quot;ad&quot;,&quot;ae&quot;,&quot;af&quot;,&quot;bd&quot;,&quot;be&quot;,&quot;bf&quot;,&quot;cd&quot;,&quot;ce&quot;,&quot;cf&quot;]
-</pre>
+</pre>   
 
 <p><strong class="example">Example 2:</strong></p>
 
